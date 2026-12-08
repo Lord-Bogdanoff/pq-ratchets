@@ -259,6 +259,16 @@
       "hard_bound": 2500,
       "checker": "evm-equivalence-v1",
       "reference_hash": "e7b9f9c3e9f24e05f8f7bd25279690bf5e50b3f8bcb9b7af9e5007a64768bef2"
+    },
+    {
+      "id": "ethfalcon-core-evm",
+      "metric": "exec_gas",
+      "direction": "minimize",
+      "baseline_value": 1305990,
+      "min_step_delta": 13000,
+      "hard_bound": 25000,
+      "checker": "evm-equivalence-v1",
+      "reference_hash": "b5d53aee291ec5ab74603084342561dc9eb7d97187198f6f46c3b56aca7baece"
     }
   ]
 }
