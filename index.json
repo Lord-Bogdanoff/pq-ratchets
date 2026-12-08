@@ -13,15 +13,20 @@
       "evidenceKind": "ratchet",
       "verification": "verified",
       "title": "Four-column theta on single-copy Keccak-f[1600] rows at 27,659 gas",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "325",
+      "awardBudget": "325",
+      "initialPaid": "260",
+      "impactReserve": "65",
+      "reserveReturned": "65",
+      "reserveSettled": true,
       "impact": null,
       "dependencies": [
         "pr-127-3266f1c42b3e-b8f8475bb063"
       ],
       "report": "reports/pr-139-7dfa96fc5c3c-d7e248347f67.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48187523755",
-      "updatedAt": "2026-12-08T23:50:58.082Z",
+      "updatedAt": "2026-12-08T23:51:04.609Z",
       "commentId": 7534694413,
       "needsResume": true
     },
