@@ -15,6 +15,23 @@
       "title": "ethfalcon-nttfw512-evm: 87,014 gas via 7-layer 2-lane nilpotent-epsilon lazy SWAR",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2450",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2450",
+        "problem": "pq-ratchets",
+        "returned_points": "490",
+        "total_award_budgets": "49600",
+        "total_awarded": "49600",
+        "total_impact_points": "0",
+        "total_initial_points": "49600",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "9905",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-214-e3d8e8c4a592-d7d666e9e86c.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48332024767",
-      "updatedAt": "2026-12-09T15:40:05.385Z",
+      "updatedAt": "2026-12-09T15:40:13.253Z",
       "commentId": 7555938440,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-213-e4bc2ee7c3fe-f7ed4f0a1294",
