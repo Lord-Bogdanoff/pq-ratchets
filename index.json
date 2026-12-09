@@ -13,7 +13,7 @@
       "evidenceKind": "ratchet",
       "verification": "verified",
       "title": "ETHFALCON 512-point inverse NTT at 146,468 gas via Layer 1-8 lazy differences, non-subtracted sums, and direct-q final scaling",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-215-ba57ec23f451-dd0b926c9374.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48339140091",
-      "updatedAt": "2026-12-09T15:47:12.228Z",
+      "updatedAt": "2026-12-09T15:47:20.184Z",
       "commentId": 7556545633,
       "needsResume": true
     },
