@@ -13,13 +13,17 @@
       "evidenceKind": "ratchet",
       "verification": "verified",
       "title": "Unrolled 3-round replicated-rotation Keccak-f[1600] slice at 4,670 gas via zero-MUL bitwise replication, dual-edge R0 loads, and direct in-place return packing",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-42-dd613a4be5be-781e32c026f2",
+        "pr-153-1da4ee713d8c-0a6d7bd54f0b",
+        "pr-127-3266f1c42b3e-b8f8475bb063"
+      ],
       "report": "reports/pr-186-77c45eb2ce28-6e008732a97b.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48259386947",
-      "updatedAt": "2026-12-09T08:20:25.077Z",
+      "updatedAt": "2026-12-09T08:20:29.812Z",
       "commentId": 7544831766,
       "needsResume": true
     },
