@@ -13,13 +13,16 @@
       "evidenceKind": "ratchet",
       "verification": "verified",
       "title": "Falcon-512 normalization in 77,264 gas via fused Pass B + SWAR and 16-lane unrolling",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-156-caadcff6ed69-dbbeaf2e9e75",
+        "pr-126-e34e5e5598d2-ee8946a008fc"
+      ],
       "report": "reports/pr-188-535ffa5efc90-c6d3bde9012c.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48265361738",
-      "updatedAt": "2026-12-09T08:58:57.550Z",
+      "updatedAt": "2026-12-09T08:59:03.092Z",
       "commentId": 7545691957,
       "needsResume": true
     },
