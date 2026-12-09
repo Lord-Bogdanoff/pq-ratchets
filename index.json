@@ -15,6 +15,23 @@
       "title": "Decode interior ML-DSA inverse NTT coefficients with overlapping calldata windows at 34,696 gas",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1175",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1175",
+        "problem": "pq-ratchets",
+        "returned_points": "235",
+        "total_award_budgets": "43175",
+        "total_awarded": "43175",
+        "total_impact_points": "0",
+        "total_initial_points": "43175",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "8620",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-171-936c38ce33fa-63882e9516aa.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48200111813",
-      "updatedAt": "2026-12-09T02:26:45.989Z",
+      "updatedAt": "2026-12-09T02:26:51.077Z",
       "commentId": 7537965583,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-169-85acce5769dc-06ec2871a653",
