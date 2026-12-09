@@ -15,6 +15,23 @@
       "title": "Unrolled calldata-limb WHIR coset-8 fold without intermediate biases at 5,310 gas",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1450",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1450",
+        "problem": "pq-ratchets",
+        "returned_points": "290",
+        "total_award_budgets": "53750",
+        "total_awarded": "53750",
+        "total_impact_points": "0",
+        "total_initial_points": "53750",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "10735",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-234-bc442ef7e499-907563f56389.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48408011616",
-      "updatedAt": "2026-12-09T21:31:13.493Z",
+      "updatedAt": "2026-12-09T21:31:18.775Z",
       "commentId": 7566194845,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-231-3f514b2acad8-e8da1cbb85a0",
