@@ -15,6 +15,23 @@
       "title": "shake256-keccak-perm-evm: 3,655 gas via fused Round-0 row SWAR, shared two-lane rho products, and 2-MUL RC shift register",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4350",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4350",
+        "problem": "pq-ratchets",
+        "returned_points": "870",
+        "total_award_budgets": "52625",
+        "total_awarded": "52625",
+        "total_impact_points": "0",
+        "total_initial_points": "52625",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "10510",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-226-1cfb22e66e1a-c2708f69a51a.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48393507100",
-      "updatedAt": "2026-12-09T20:17:37.885Z",
+      "updatedAt": "2026-12-09T20:17:43.755Z",
       "commentId": 7564138991,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-224-b755a6cad5df-03fdbafb1905",
