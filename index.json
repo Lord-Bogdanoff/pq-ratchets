@@ -13,13 +13,19 @@
       "evidenceKind": "ratchet",
       "verification": "verified",
       "title": "ETHFALCON-512 fused core at 411,580 gas: 12-twiddle PUSH21 single-CODECOPY table, 2-swap pre-pushed-4q fused Pass 3, and MSIZE-appended Pass 1",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-176-55ee89dedd9d-2d63f2922bbf",
+        "pr-158-f83469a43c28-63a20aac54cc",
+        "pr-155-298596a5692c-9ec64e0282d9",
+        "pr-115-d01702f6db25-161aa55c2c92",
+        "pr-120-3da869ca58e9-a394afbb5a88"
+      ],
       "report": "reports/pr-177-3ed3584d9c06-85283002fb3f.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48232492505",
-      "updatedAt": "2026-12-09T05:08:12.378Z",
+      "updatedAt": "2026-12-09T05:08:17.998Z",
       "commentId": 7540874979,
       "needsResume": true
     },
