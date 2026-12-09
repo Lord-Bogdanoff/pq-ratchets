@@ -13,13 +13,17 @@
       "evidenceKind": "ratchet",
       "verification": "verified",
       "title": "leanPCS coset-8 fold at 13,447 gas: stack-resident K=2 challenge masks, deferred reduction, and inlined HM-consuming tower reduction",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-146-da93996efd34-4a74dc56bc5a",
+        "pr-152-3f0de3c1a6ea-5794f2b0232f",
+        "pr-132-cc454eea649f-c172b31422ab"
+      ],
       "report": "reports/pr-173-a12fcdbfd927-aca78de8f604.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48200111813",
-      "updatedAt": "2026-12-09T02:29:11.998Z",
+      "updatedAt": "2026-12-09T02:29:16.339Z",
       "commentId": 7538001963,
       "needsResume": true
     },
