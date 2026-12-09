@@ -15,6 +15,23 @@
       "title": "leanPCS coset-8 fold at 13,447 gas: stack-resident K=2 challenge masks, deferred reduction, and inlined HM-consuming tower reduction",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1725",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1725",
+        "problem": "pq-ratchets",
+        "returned_points": "345",
+        "total_award_budgets": "43400",
+        "total_awarded": "43400",
+        "total_impact_points": "0",
+        "total_initial_points": "43400",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "8665",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -37,9 +54,9 @@
       ],
       "report": "reports/pr-173-a12fcdbfd927-aca78de8f604.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48200111813",
-      "updatedAt": "2026-12-09T02:37:46.911Z",
+      "updatedAt": "2026-12-09T02:37:52.774Z",
       "commentId": 7538001963,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-171-936c38ce33fa-63882e9516aa",
