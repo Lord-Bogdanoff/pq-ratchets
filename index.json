@@ -15,6 +15,23 @@
       "title": "Re-scheduled ML-DSA inverse NTT at 35,275 gas (mldsa-nttinv256-packed-evm)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "pq-ratchets",
+        "returned_points": "30",
+        "total_award_budgets": "42875",
+        "total_awarded": "42875",
+        "total_impact_points": "0",
+        "total_initial_points": "42875",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "8560",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-159-df6fe7bbae06-f6e5102aa293.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48199974336",
-      "updatedAt": "2026-12-09T02:06:04.667Z",
+      "updatedAt": "2026-12-09T02:06:10.306Z",
       "commentId": 7536366436,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-158-f83469a43c28-63a20aac54cc",
