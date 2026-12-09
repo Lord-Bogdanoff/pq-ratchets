@@ -15,6 +15,23 @@
       "title": "Fused Falcon-512 core at 1,168,904 gas: cross-stage expand elimination (compact-operand vecmul + inline hash-lane extraction)",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1700",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1700",
+        "problem": "pq-ratchets",
+        "returned_points": "340",
+        "total_award_budgets": "39475",
+        "total_awarded": "39475",
+        "total_impact_points": "0",
+        "total_initial_points": "39475",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "7880",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-148-0132d21aba79-9a9f08605b40.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48188561087",
-      "updatedAt": "2026-12-09T00:32:18.053Z",
+      "updatedAt": "2026-12-09T00:32:23.933Z",
       "commentId": 7535080021,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-146-da93996efd34-4a74dc56bc5a",
