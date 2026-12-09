@@ -15,6 +15,23 @@
       "title": "ethfalcon-nttinv512-evm: 81,327 gas via MASK128 Layer-9 lane extraction, folded n^-1 MOD outputs and stack-resident Pass-2 twiddles",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1775",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1775",
+        "problem": "pq-ratchets",
+        "returned_points": "355",
+        "total_award_budgets": "54075",
+        "total_awarded": "54075",
+        "total_impact_points": "0",
+        "total_initial_points": "54075",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "10800",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-225-e655a62c9992-d36e11369c04.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48416333804",
-      "updatedAt": "2026-12-09T22:17:30.747Z",
+      "updatedAt": "2026-12-09T22:17:36.255Z",
       "commentId": 7567320033,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-234-bc442ef7e499-907563f56389",
