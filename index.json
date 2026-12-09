@@ -15,6 +15,23 @@
       "title": "Direct-calldata dual-window 3-term interleaved gather for ML-DSA-44 unpackZ at 27,381 gas",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "650",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "650",
+        "problem": "pq-ratchets",
+        "returned_points": "130",
+        "total_award_budgets": "45550",
+        "total_awarded": "45550",
+        "total_impact_points": "0",
+        "total_initial_points": "45550",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "9095",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -37,9 +54,9 @@
       ],
       "report": "reports/pr-184-0c4f1a7f9dee-6366f5df8704.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48257193485",
-      "updatedAt": "2026-12-09T08:12:58.242Z",
+      "updatedAt": "2026-12-09T08:13:03.801Z",
       "commentId": 7544512964,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-183-ac18cdb733a1-d0bba64e9096",
