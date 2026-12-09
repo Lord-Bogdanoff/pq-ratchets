@@ -15,6 +15,23 @@
       "title": "ethfalcon-normalize512-evm: 72,404 gas via zero-padded 128-byte memory-window lane extraction",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3000",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3000",
+        "problem": "pq-ratchets",
+        "returned_points": "600",
+        "total_award_budgets": "50950",
+        "total_awarded": "50950",
+        "total_impact_points": "0",
+        "total_initial_points": "50950",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "10175",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-219-3d2781a20643-8c345de32925.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48357435121",
-      "updatedAt": "2026-12-09T17:17:29.843Z",
+      "updatedAt": "2026-12-09T17:17:35.353Z",
       "commentId": 7559326114,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-217-b608e8d667b6-4e49e00a6e46",
