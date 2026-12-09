@@ -13,13 +13,17 @@
       "evidenceKind": "ratchet",
       "verification": "verified",
       "title": "leanPCS privacy PIOP sumcheck at 25,710 gas: stack-resident challenge masks, K=2 double-bit Horner, and binary-tree byte broadcast",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-137-4e8f92818e61-f8f4b29fad76",
+        "pr-132-cc454eea649f-c172b31422ab",
+        "pr-129-2f5b6ba7a6ce-e99f4d191feb"
+      ],
       "report": "reports/pr-152-3f0de3c1a6ea-5794f2b0232f.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48188561087",
-      "updatedAt": "2026-12-09T00:34:54.073Z",
+      "updatedAt": "2026-12-09T00:34:59.656Z",
       "commentId": 7535381950,
       "needsResume": true
     },
