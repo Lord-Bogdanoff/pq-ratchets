@@ -15,6 +15,23 @@
       "title": "Place reversed input fragments and paired outputs with overlapping stores at 33,534 gas",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1325",
+        "problem": "pq-ratchets",
+        "returned_points": "265",
+        "total_award_budgets": "44100",
+        "total_awarded": "44100",
+        "total_impact_points": "0",
+        "total_initial_points": "44100",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "8805",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-179-83799f40a38e-bf9233ada5b9.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48223089489",
-      "updatedAt": "2026-12-09T03:56:34.720Z",
+      "updatedAt": "2026-12-09T03:56:40.831Z",
       "commentId": 7539565224,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-177-959274e0b033-13f6ceeb0ecd",
