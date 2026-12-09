@@ -13,13 +13,17 @@
       "evidenceKind": "ratchet",
       "verification": "verified",
       "title": "Direct-calldata dual-window 3-term interleaved gather for ML-DSA-44 unpackZ at 27,381 gas",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-179-83799f40a38e-bf9233ada5b9",
+        "pr-172-0c9e32b66ee3-91852a350b54",
+        "pr-104-5855076f6ff5-9365a4af85bc"
+      ],
       "report": "reports/pr-184-0c4f1a7f9dee-6366f5df8704.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48257193485",
-      "updatedAt": "2026-12-09T08:05:45.597Z",
+      "updatedAt": "2026-12-09T08:05:51.234Z",
       "commentId": 7544512964,
       "needsResume": true
     },
