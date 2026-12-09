@@ -13,7 +13,7 @@
       "evidenceKind": "ratchet",
       "verification": "verified",
       "title": "Keccak-f[1600] in 27,236 gas with paired column corrections",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-153-1da4ee713d8c-0a6d7bd54f0b.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48188561087",
-      "updatedAt": "2026-12-09T00:46:33.750Z",
+      "updatedAt": "2026-12-09T00:46:40.196Z",
       "commentId": 7535756808,
       "needsResume": true
     },
