@@ -15,6 +15,23 @@
       "title": "Canonicalize eight ML-DSA response coefficients using replicated borrow bits",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2675",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2675",
+        "problem": "pq-ratchets",
+        "returned_points": "535",
+        "total_award_budgets": "50725",
+        "total_awarded": "50725",
+        "total_impact_points": "0",
+        "total_initial_points": "50725",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "10130",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-217-b608e8d667b6-4e49e00a6e46.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48343633677",
-      "updatedAt": "2026-12-09T16:24:04.639Z",
+      "updatedAt": "2026-12-09T16:24:11.028Z",
       "commentId": 7557578538,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-216-a192a5ab7f56-3629b8193844",
