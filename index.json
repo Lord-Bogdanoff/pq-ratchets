@@ -15,6 +15,23 @@
       "title": "A verifiable stack schedule for the packed ML-DSA forward NTT at 30,434 gas",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1475",
+        "problem": "pq-ratchets",
+        "returned_points": "295",
+        "total_award_budgets": "44250",
+        "total_awarded": "44250",
+        "total_impact_points": "0",
+        "total_initial_points": "44250",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "8835",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-181-6b98338fd0fc-686dab8f6907.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48231400475",
-      "updatedAt": "2026-12-09T05:01:04.547Z",
+      "updatedAt": "2026-12-09T05:01:09.780Z",
       "commentId": 7540720141,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-180-6af42ceb4e1e-e551b2e3ecf2",
