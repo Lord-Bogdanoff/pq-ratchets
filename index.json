@@ -15,6 +15,23 @@
       "title": "Fused Falcon-512 core: direct packed-calldata decode and in-place transform pipeline",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "pq-ratchets",
+        "returned_points": "95",
+        "total_award_budgets": "40425",
+        "total_awarded": "40425",
+        "total_impact_points": "0",
+        "total_initial_points": "40425",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "8070",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-150-1175603b7404-f58f2b04e86c.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48188561087",
-      "updatedAt": "2026-12-09T01:02:07.672Z",
+      "updatedAt": "2026-12-09T01:02:14.067Z",
       "commentId": 7536169968,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-153-1da4ee713d8c-0a6d7bd54f0b",
