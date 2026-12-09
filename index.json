@@ -15,6 +15,23 @@
       "title": "Gather both ML-DSA response windows cyclically at 25,850 gas",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2125",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2125",
+        "problem": "pq-ratchets",
+        "returned_points": "425",
+        "total_award_budgets": "47225",
+        "total_awarded": "47225",
+        "total_impact_points": "0",
+        "total_initial_points": "47225",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "9430",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-191-1b759077e7ad-c2f4fb079954.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48326447465",
-      "updatedAt": "2026-12-09T14:49:29.705Z",
+      "updatedAt": "2026-12-09T14:49:35.183Z",
       "commentId": 7554582543,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-204-b3b2fe230239-8874e82391f8",
