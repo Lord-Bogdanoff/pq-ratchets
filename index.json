@@ -13,13 +13,16 @@
       "evidenceKind": "ratchet",
       "verification": "verified",
       "title": "Falcon-512 normalization in 80,293 gas with paired range flags",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-126-e34e5e5598d2-ee8946a008fc",
+        "pr-80-d441ff634628-1a07f8512093"
+      ],
       "report": "reports/pr-156-caadcff6ed69-dbbeaf2e9e75.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48188721913",
-      "updatedAt": "2026-12-09T01:24:45.196Z",
+      "updatedAt": "2026-12-09T01:24:50.467Z",
       "commentId": 7536383772,
       "needsResume": true
     },
