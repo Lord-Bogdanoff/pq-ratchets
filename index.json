@@ -15,6 +15,23 @@
       "title": "Keccak-f[1600] in 23,843 gas via zero-dead-stack 7-word diagonal-packed 4-lane SWAR",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1250",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1250",
+        "problem": "pq-ratchets",
+        "returned_points": "250",
+        "total_award_budgets": "46900",
+        "total_awarded": "46900",
+        "total_impact_points": "0",
+        "total_initial_points": "46900",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "9365",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-204-b3b2fe230239-8874e82391f8.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48304820490",
-      "updatedAt": "2026-12-09T12:56:22.754Z",
+      "updatedAt": "2026-12-09T12:56:28.599Z",
       "commentId": 7551412569,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-201-a37d64959999-6cea7f899192",
