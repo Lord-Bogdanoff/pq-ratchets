@@ -13,7 +13,7 @@
       "evidenceKind": "ratchet",
       "verification": "verified",
       "title": "Keccak-f[1600] in 26,810 gas with 11-lane carry and time-varying lane complementation",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-201-a37d64959999-6cea7f899192.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48299327000",
-      "updatedAt": "2026-12-09T12:26:35.277Z",
+      "updatedAt": "2026-12-09T12:26:40.903Z",
       "commentId": 7550610772,
       "needsResume": true
     },
