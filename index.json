@@ -15,6 +15,23 @@
       "title": "Falcon-512 normalization in 77,264 gas via fused Pass B + SWAR and 16-lane unrolling",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "6250",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "6250",
+        "problem": "pq-ratchets",
+        "returned_points": "1250",
+        "total_award_budgets": "46025",
+        "total_awarded": "46025",
+        "total_impact_points": "0",
+        "total_initial_points": "46025",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "9190",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -36,9 +53,9 @@
       ],
       "report": "reports/pr-188-535ffa5efc90-c6d3bde9012c.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48265361738",
-      "updatedAt": "2026-12-09T09:06:08.093Z",
+      "updatedAt": "2026-12-09T09:06:13.846Z",
       "commentId": 7545691957,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-186-77c45eb2ce28-6e008732a97b",
