@@ -15,6 +15,23 @@
       "title": "ETHFALCON fused core (n = 512) at 430,997 gas: butterflies scheduled with pre-pushed moduli and chained operands",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "5975",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5975",
+        "problem": "pq-ratchets",
+        "returned_points": "1195",
+        "total_award_budgets": "43950",
+        "total_awarded": "43950",
+        "total_impact_points": "0",
+        "total_initial_points": "43950",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "8775",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-176-55ee89dedd9d-2d63f2922bbf.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48220844986",
-      "updatedAt": "2026-12-09T03:38:47.900Z",
+      "updatedAt": "2026-12-09T03:38:55.064Z",
       "commentId": 7539251268,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-172-0c9e32b66ee3-91852a350b54",
