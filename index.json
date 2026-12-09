@@ -15,6 +15,23 @@
       "title": "ethfalcon-nttinv512-evm: 87,316 gas via pack-after-L1 8-layer nilpotent-epsilon SWAR",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3225",
+        "problem": "pq-ratchets",
+        "returned_points": "645",
+        "total_award_budgets": "51175",
+        "total_awarded": "51175",
+        "total_impact_points": "0",
+        "total_initial_points": "51175",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "10220",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-220-2682dc6ea111-a0afa35dfdc5.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48371317527",
-      "updatedAt": "2026-12-09T18:26:26.565Z",
+      "updatedAt": "2026-12-09T18:26:31.821Z",
       "commentId": 7561195963,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-219-3d2781a20643-8c345de32925",
