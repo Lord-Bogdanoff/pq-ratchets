@@ -11,15 +11,15 @@
       "policy": "8f4edd4e8703549f8a25c23c5c75227e9e5bfccd456765f7288f408e7987a078",
       "protocolCommit": "18e5ad97b9a5085442fc4f6fd7dc2630a5edb32d",
       "title": "Submission PR #228",
-      "status": "verifying",
+      "status": "invalid",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-228-8e968af61f57-21b58325cd77.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48396089501",
-      "updatedAt": "2026-12-09T20:19:51.459Z",
+      "updatedAt": "2026-12-09T20:20:06.491Z",
       "commentId": 7564508833,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-226-1cfb22e66e1a-c2708f69a51a",
