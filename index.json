@@ -20,13 +20,22 @@
       "impactReserve": "95",
       "reserveReturned": "95",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-215-ba57ec23f451-dd0b926c9374",
+        "status": "settled",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "95",
+        "allocations": [],
+        "reason": "No verified direct dependency; the unused reserve returns to the result's contributor."
+      },
       "dependencies": [
         "pr-128-befba22f198f-75df3fdbebab"
       ],
       "report": "reports/pr-215-ba57ec23f451-dd0b926c9374.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48339140091",
-      "updatedAt": "2026-12-09T15:54:33.178Z",
+      "updatedAt": "2026-12-09T15:54:43.225Z",
       "commentId": 7556545633,
       "needsResume": true
     },
