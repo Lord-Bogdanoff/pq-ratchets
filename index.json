@@ -15,6 +15,23 @@
       "title": "ethfalcon-nttfw512-evm: 70,273 gas via MULMOD-free SWAR layer 9 with q-interleaved pass-3 stack",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "800",
+        "problem": "pq-ratchets",
+        "returned_points": "160",
+        "total_award_budgets": "53100",
+        "total_awarded": "53100",
+        "total_impact_points": "0",
+        "total_initial_points": "53100",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "10605",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-229-3be5e034893f-5e89cbbf74fd.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48398326662",
-      "updatedAt": "2026-12-09T20:41:44.131Z",
+      "updatedAt": "2026-12-09T20:41:50.781Z",
       "commentId": 7564825076,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-228-8e968af61f57-21b58325cd77",
