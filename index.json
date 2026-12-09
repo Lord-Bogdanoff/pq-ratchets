@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "id": "pr-142-d660626c6e91-bb4f8daf2986",
+      "contract": "0xb8b9102Db3777C43113046E4470e33e5fa358A53",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-ratchets",
+      "pr": 142,
+      "head": "d660626c6e91fe6f7097efa7cba78abee005e593",
+      "wallet": "0x8d594416821aca329a18C9C9a25f8B1DE6f3e297",
+      "policy": "8f4edd4e8703549f8a25c23c5c75227e9e5bfccd456765f7288f408e7987a078",
+      "protocolCommit": "b27b6f5b323fed09eb0d36649801bf469c33fced",
+      "title": "Submission PR #142",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-142-d660626c6e91-bb4f8daf2986.json",
+      "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48187523755",
+      "updatedAt": "2026-12-09T00:02:12.488Z",
+      "commentId": 7534848476,
+      "needsResume": true
+    },
+    {
       "id": "pr-126-e34e5e5598d2-ee8946a008fc",
       "contract": "0xb8b9102Db3777C43113046E4470e33e5fa358A53",
       "chainId": 61999,
