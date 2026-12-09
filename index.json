@@ -15,6 +15,23 @@
       "title": "Falcon-512 forward NTT at 146,120 gas with deferred residues and dead-label elimination",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "950",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "950",
+        "problem": "pq-ratchets",
+        "returned_points": "190",
+        "total_award_budgets": "47700",
+        "total_awarded": "47700",
+        "total_impact_points": "0",
+        "total_initial_points": "47700",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "9525",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -36,9 +53,9 @@
       ],
       "report": "reports/pr-210-09d9d0c075aa-0aed13c6b3b5.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48326447465",
-      "updatedAt": "2026-12-09T14:59:28.831Z",
+      "updatedAt": "2026-12-09T14:59:34.447Z",
       "commentId": 7554712197,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-191-1b759077e7ad-c2f4fb079954",
