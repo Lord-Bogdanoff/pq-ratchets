@@ -15,6 +15,23 @@
       "title": "ETHFALCON-512 at 398,271 gas with Chinese-remainder twiddle records and shared middle-pass roots",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3800",
+        "problem": "pq-ratchets",
+        "returned_points": "760",
+        "total_award_budgets": "48175",
+        "total_awarded": "48175",
+        "total_impact_points": "0",
+        "total_initial_points": "48175",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "9620",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-212-8768c031be3f-c2c297309178.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48332024767",
-      "updatedAt": "2026-12-09T15:19:47.420Z",
+      "updatedAt": "2026-12-09T15:19:53.214Z",
       "commentId": 7555448756,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-210-09d9d0c075aa-0aed13c6b3b5",
