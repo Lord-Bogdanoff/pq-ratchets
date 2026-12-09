@@ -13,13 +13,16 @@
       "evidenceKind": "ratchet",
       "verification": "verified",
       "title": "Falcon-512 forward NTT at 146,120 gas with deferred residues and dead-label elimination",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-136-583fab211b88-23edb72a08f9",
+        "pr-115-d01702f6db25-161aa55c2c92"
+      ],
       "report": "reports/pr-210-09d9d0c075aa-0aed13c6b3b5.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48326447465",
-      "updatedAt": "2026-12-09T14:52:11.371Z",
+      "updatedAt": "2026-12-09T14:52:16.166Z",
       "commentId": 7554712197,
       "needsResume": true
     },
