@@ -15,6 +15,23 @@
       "title": "Spread four ML-DSA-44 response coefficients in two carry-free stages at 39,487 gas",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "550",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "550",
+        "problem": "pq-ratchets",
+        "returned_points": "110",
+        "total_award_budgets": "38050",
+        "total_awarded": "38050",
+        "total_impact_points": "0",
+        "total_initial_points": "38050",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "7595",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-142-d660626c6e91-bb4f8daf2986.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48187523755",
-      "updatedAt": "2026-12-09T00:11:28.280Z",
+      "updatedAt": "2026-12-09T00:11:34.437Z",
       "commentId": 7534848476,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-126-e34e5e5598d2-ee8946a008fc",
