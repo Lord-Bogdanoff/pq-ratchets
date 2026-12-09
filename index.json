@@ -15,18 +15,38 @@
       "title": "leansphincs-144bit-wotsc-leaf-evm is not its pinned upstream otsLeaf and its 32-bit encoding is second-message forgeable in ~2^32 hashes",
       "status": "credited",
       "points": "30",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1805",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "30",
+        "points": "1805",
+        "problem": "pq-ratchets",
+        "returned_points": "355",
+        "total_award_budgets": "54105",
+        "total_awarded": "54105",
+        "total_impact_points": "0",
+        "total_initial_points": "54105",
+        "total_note_points": "105",
+        "total_reserved_points": "0",
+        "total_returned_points": "10800",
+        "transferable": false
+      },
       "awardBudget": "30",
       "initialPaid": "30",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-235-9966fa432fb4-0e132241f1c8",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-235-9966fa432fb4-0e132241f1c8.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48428580817",
-      "updatedAt": "2026-12-09T23:35:24.829Z",
+      "updatedAt": "2026-12-09T23:35:34.452Z",
       "commentId": 7569026612,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-225-e655a62c9992-d36e11369c04",
