@@ -15,6 +15,23 @@
       "title": "Stack-resident nine-coefficient WHIR coset-8 fold at 5,958 gas",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3325",
+        "problem": "pq-ratchets",
+        "returned_points": "665",
+        "total_award_budgets": "43025",
+        "total_awarded": "43025",
+        "total_impact_points": "0",
+        "total_initial_points": "43025",
+        "total_note_points": "75",
+        "total_reserved_points": "0",
+        "total_returned_points": "8590",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-169-85acce5769dc-06ec2871a653.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48199974336",
-      "updatedAt": "2026-12-09T02:16:26.605Z",
+      "updatedAt": "2026-12-09T02:16:32.680Z",
       "commentId": 7537515811,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-159-df6fe7bbae06-f6e5102aa293",
