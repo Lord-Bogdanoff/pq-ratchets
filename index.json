@@ -13,7 +13,7 @@
       "evidenceKind": "ratchet",
       "verification": "verified",
       "title": "leanPCS coset fold in 15,114 gas with deferred tower recombination",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-146-da93996efd34-4a74dc56bc5a.json",
       "run": "https://github.com/MuncleUscles/pq-ratchets/actions/runs/48187523755",
-      "updatedAt": "2026-12-09T00:15:53.971Z",
+      "updatedAt": "2026-12-09T00:16:00.888Z",
       "commentId": 7534826589,
       "needsResume": true
     },
